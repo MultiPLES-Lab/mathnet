@@ -35,6 +35,10 @@
     "backup_sha256": "3f7fe2a29d32be7d93afd450b6c57ca52c9edca04ff8e8d8917edfcd92e4debe",
     "output_sha256": "48f5b86fa0fd6adaec38d755b7c59e9d838523c3458bd220acf109fc1bbe4b7f"
   },
+  "cao2026string-harp.jpg": {
+    "backup_sha256": "7cfd990c7985118f383841f5b7cbd5078ee8360c7a3b30c826fc5c73202a19e4",
+    "output_sha256": "4ec6d859900356b4b8e98aab0da46fa9c9e9be79caa11a1ecf4839c0a355db19"
+  },
   "chen2022midas.jpg": {
     "backup_sha256": "f2f8dd54d6297ed680f52da04fabfab0d53b1f0fdf33cfaeb4e19ac7fda26c7b",
     "output_sha256": "0cb0b9cced3303ec6a970f72ca011de9a66c1295ad81c4ef5a7972f9deb3508f"
