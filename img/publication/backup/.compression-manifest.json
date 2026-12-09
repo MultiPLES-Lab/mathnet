@@ -735,6 +735,14 @@
     "backup_sha256": "ec6a21b5223c2c778244e00c1c7d2a64eb3a0527ce9d0803e058d466ec992fc3",
     "output_sha256": "df2c6b14135a94ce608e2bdef6774633c44e5a012079e27aea3d95fb621363ec"
   },
+  "yuan2026actuatortwin.jpg": {
+    "backup_sha256": "a972b024dac86fcaacb3ba537b40b52f2785161b3dac0e35396135b6b5b8afb2",
+    "output_sha256": "741a2a681bacbbca524d1a1758eddd8f81028a6852f4fae7ee0cb544a8e90532"
+  },
+  "yuan2026articulated.jpg": {
+    "backup_sha256": "a8bdf2793e35e403aeff13f400e82f3fade90e848049fabc855ce8e68bdf7664",
+    "output_sha256": "535b8c2e6a2407eca5a371c89010e1811e4b01ac0dee9e85c087031b7ddc83e4"
+  },
   "yuan2026yarn.jpg": {
     "backup_sha256": "c258a264d2934a8e91535884799a4af0e8a61dfe9adcf18c481cd7fbac40ded9",
     "output_sha256": "a5e730f16c55077a787a6a673b9d171c042206ad5b9dd353a66762fb64b20b9e"
