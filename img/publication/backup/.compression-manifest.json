@@ -207,6 +207,10 @@
     "backup_sha256": "24c84aadbde42d177d12d864fd3aca14897628000ce374d1e4864050484f27f9",
     "output_sha256": "caa2046d9d0c0b5ea3c247620b4d42bed76e904d28052a2a5fab8e8bafae8c07"
   },
+  "he2026-3d-coding.jpg": {
+    "backup_sha256": "fcddb1c00a7df3149446388805d7f7944baccab36276e363c00e85b1d8f26446",
+    "output_sha256": "f6f6ffad49935a7cc6ec820531663e6578090b1cacd485110f965831dcdcd1b0"
+  },
   "he2026articulatearena.jpg": {
     "backup_sha256": "466c56f76f0f4abc941894af2facb142a439c58dae57d0171dab818d2b918c46",
     "output_sha256": "3fbe00c62bd4c2065ecc89dc0309925f692ff17bd1e5ca49f5e08b38d949fa37"
