@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Wed, 08 Jul 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Wed, 25 Nov 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.math.ucla.edu/aivc/people/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Junli Cao</title>
+				<link>https://www.math.ucla.edu/aivc/people/_alumni_profiles/junli/</link>
+				<pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.math.ucla.edu/aivc/people/_alumni_profiles/junli/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Pingying Chen</title>
 				<link>https://www.math.ucla.edu/aivc/people/_alumni_profiles/pingying/</link>
@@ -46,6 +53,13 @@
 				<link>https://www.math.ucla.edu/aivc/people/_alumni_profiles/yidong/</link>
 				<pubDate>Tue, 01 Aug 2023 00:00:00 +0000</pubDate>
 				<guid>https://www.math.ucla.edu/aivc/people/_alumni_profiles/yidong/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Chang Yu</title>
+				<link>https://www.math.ucla.edu/aivc/people/_alumni_profiles/chang/</link>
+				<pubDate>Fri, 28 Jul 2023 00:00:00 +0000</pubDate>
+				<guid>https://www.math.ucla.edu/aivc/people/_alumni_profiles/chang/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -130,6 +144,13 @@
 				<link>https://www.math.ucla.edu/aivc/people/_alumni_profiles/jingkai/</link>
 				<pubDate>Thu, 22 Jan 2026 00:00:00 +0000</pubDate>
 				<guid>https://www.math.ucla.edu/aivc/people/_alumni_profiles/jingkai/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Xiaoying Wang</title>
+				<link>https://www.math.ucla.edu/aivc/people/_alumni_profiles/xiaoying/</link>
+				<pubDate>Thu, 22 Jan 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.math.ucla.edu/aivc/people/_alumni_profiles/xiaoying/</guid>
 				<description></description>
 			</item>
 			<item>
